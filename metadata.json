@@ -1,0 +1,6 @@
+{
+  "name": "DeviceForge AI",
+  "description": "Android virtual device manager and fingerprint simulator with AI capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
